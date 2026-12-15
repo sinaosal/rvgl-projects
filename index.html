@@ -4,42 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>XMenu RVGL Chaos</title>
-  <meta name="description" content="XMenu - Trainer menu and Chaos Mod for RVGL 23.1030a1 (64-bit).">
+  <meta name="description" content="XMenu - Trainer menu and Chaos Mod for RVGL 23.1030a1 (Windows, Linux and macOS).">
   <link rel="icon" type="image/png" href="XMenu-Logo.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <img src="XMenu-Logo.png" alt="XMenu" width="200">
   <h1>XMenu RVGL Chaos</h1>
-  <p>Trainer menu and Chaos Mod for   RVGL 23.1030a1 (64-bit and 32-bit).</p>
+  <p>Trainer menu and Chaos Mod for RVGL 23.1030a1 (Windows 64-bit and 32-bit, Linux 64-bit, macOS). Press F7 in-game to open it.</p>
 
-  <p><a href="downloads/win64/XMenu-0.1.0.3.zip" download>Download XMenu 0.1.0.3 (win64)</a></p>
-  <p><a href="downloads/win32/XMenu-0.1.0.3-win32.zip" download>Download XMenu 0.1.0.3 (win32) [EXPERIMENTAL]</a></p>
-
-  <h2>Changelog</h2>
-  <h3>0.1.0.3</h3>
+  <h2>Download XMenu 0.1.0.6</h2>
   <ul>
-    <li>New camera and Chaos effect: Super Mario 64 Camera - hangs behind your car like Lakitu instead of turning with it; Numpad 4/6 swing it 45 degrees, Numpad 8/2 zoom</li>
-    <li>New Chaos effects: Realistic Cars? (cars stop resisting spins for 30 seconds) and What the car doin? (spins build up instead for 20 seconds; Unstable)</li>
-    <li>Platinum Credits is now called Re-Volt Credits, as the same credits also play from Options &gt; View Credits</li>
-    <li>Add 5 Laps and Add 10 Laps are replaced with Add 1 Lap and Add 3 Laps</li>
-    <li>Unaware holds its first frame for a moment before each play, like in other chaos mods</li>
-    <li>Chaos Debug Options has a search bar: type part of an effect name, go down to it and press Enter to trigger it</li>
-    <li>Changing your car (Player Model, We Come in Peace, Go Shopping, Like Clockwork) keeps your speed instead of stopping you</li>
-    <li>Car size effects (Paper, Wide, Tall, Long, Flat, Chonky, Reverse, Big, Tiny Cars and the rest): the wheels, springs and axles change with the body and stay in their place on the car, and the car stays on the road instead of sinking into it or floating</li>
-    <li>Skid marks and tyre smoke of those cars come from where the wheels are drawn, with skinny marks for paper cars</li>
-    <li>Car size effects are physical now: Wide Cars hit walls at their drawn width and Tall Cars stand on tall wheels. Big Cars, Very Wide Cars and C H O N K Y Cars only look that way (turn off Chaos &gt; Effect Options &gt; Physical Car Shapes to have all of them only look that way)</li>
+    <li><a href="downloads/win64/XMenu-0.1.0.6.zip" download>Windows 64-bit</a> (1.77 MB)</li>
+    <li><a href="downloads/win32/XMenu-0.1.0.6-win32.zip" download>Windows 32-bit</a> (1.71 MB)</li>
+    <li><a href="downloads/linux/XMenu-0.1.0.6-linux.zip" download>Linux</a> (3.00 MB)</li>
+    <li><a href="downloads/macos/XMenu-0.1.0.6-macos.zip" download>macOS</a> (3.00 MB, not tested yet)</li>
   </ul>
-
-  <h2>Archives</h2>
-  <p>XMenu 0.1.0.2: <a href="downloads/win64/XMenu-0.1.0.2.zip" download>win64</a> | <a href="downloads/win32/XMenu-0.1.0.2-win32.zip" download>win32 [EXPERIMENTAL]</a></p>
-  <p>XMenu 0.1.0.1: <a href="downloads/win64/XMenu-0.1.0.1.zip" download>win64</a> | <a href="downloads/win32/XMenu-0.1.0.1-win32.zip" download>win32 [EXPERIMENTAL]</a></p>
-  <p>XMenu 0.1.0.0: <a href="downloads/win64/XMenu-0.1.0.0.zip" download>win64</a> | <a href="downloads/win32/XMenu-0.1.0.0-win32.zip" download>win32 [EXPERIMENTAL]</a></p>
+  <p>Older versions: see the <a href="#changelog">changelog</a>.</p>
 
   <h2>Install</h2>
-  <p><b>RVGL Launcher:</b> close RVGL, then copy the <code>rvgl_win64</code> (or <code>rvgl_win32</code>) and <code>rvgl_assets</code> folders from the zip into <code>%LOCALAPPDATA%\rvmm\packs</code> (merge and replace).</p>
-  <p><b>Standalone:</b> copy the contents of <code>rvgl_win64</code> (or <code>rvgl_win32</code>) and <code>rvgl_assets</code> next to <code>rvgl.exe</code>.</p>
-  <p>To remove it, delete <code>version.dll</code> and <code>XMenu.dll</code>.</p>
+  <p><b>RVGL Launcher (Windows):</b> close RVGL, then copy the <code>rvgl_win64</code> (or <code>rvgl_win32</code>) and <code>rvgl_assets</code> folders from the zip into <code>%LOCALAPPDATA%\rvmm\packs</code> (merge and replace).</p>
+  <p><b>Standalone (Windows):</b> copy the contents of <code>rvgl_win64</code> (or <code>rvgl_win32</code>) and <code>rvgl_assets</code> next to <code>rvgl.exe</code>.</p>
+  <p><b>Linux:</b> copy the contents of <code>rvgl_linux</code> and <code>rvgl_assets</code> next to the <code>rvgl</code> script, then start the game with <code>./rvgl-xmenu</code> instead of <code>./rvgl</code>.</p>
+  <p><b>macOS:</b> put the contents of <code>rvgl_macos</code> next to <code>RVGL.app</code> and copy <code>XMenuAssets</code> from <code>rvgl_assets</code> into <code>~/Library/Application Support/RVGL</code>. Run <code>xattr -dr com.apple.quarantine</code> on the folder once, then start the game with <code>RVGL XMenu.command</code>. Apple Silicon Macs run it through Rosetta 2.</p>
+  <p><b>Steam Deck:</b> in Desktop Mode, install the Linux version next to a portable RVGL as above and add <code>rvgl-xmenu</code> to Steam as a non-Steam game. With the Windows RVGL Launcher under Proton, copy the Windows folders into the launcher's packs folder inside the Proton prefix and set the launcher's Launch Options to <code>WINEDLLOVERRIDES="version=n,b" %command%</code>. The README in each zip has the steps.</p>
+  <p><b>Windows on Arm:</b> Windows 11 runs the 64-bit version through emulation, Windows 10 only the 32-bit one.</p>
+  <p>macOS, Steam Deck and Windows on Arm are not tested yet. If you try one, please report whether it works and include <code>ZMenu/ZMenuLog.txt</code>.</p>
+  <p>To remove it, delete <code>version.dll</code> and <code>XMenu.dll</code> (Linux: <code>libxmenu.so</code> and <code>rvgl-xmenu</code>, macOS: <code>libxmenu.dylib</code> and <code>RVGL XMenu.command</code>).</p>
 
   <h2>Keys</h2>
   <p>
@@ -56,16 +47,21 @@
     ] (hold) - speed boost<br>
     Controller: RB + D-Pad Right opens the menu, A select, B back
   </p>
-  <p>Keys are for a US keyboard and can be changed in <code>ZMenuRVGL.ini</code>.</p>
+  <p>Keys are for a US keyboard. Change them in the menu (Trainer Settings &gt; Keybinds) or in <code>ZMenuRVGL.ini</code>.</p>
 
   <h2>Notes</h2>
-  <p>Only RVGL 23.1030a1 is supported. XMenu turns itself off in online lobbies.</p>
+  <ul>
+    <li>Only RVGL 23.1030a1 is supported. XMenu turns itself off in online lobbies.</li>
+    <li>Time Trial laps aren't saved as records or ghosts while a cheat or Chaos is changing the race.</li>
+    <li>On 32-bit RVGL the game speed effects are not available, and Tesla Mode is skipped in championships.</li>
+    <li>On Linux and macOS, custom effect sounds have to be .wav files.</li>
+  </ul>
 
   <h2>Features</h2>
 
   <h3>General</h3>
   <ul>
-    <li>Works with standalone RVGL and the RVGL Launcher.</li>
+    <li>Works with standalone RVGL and the RVGL Launcher on Windows, and with standalone RVGL on Linux and macOS.</li>
     <li>Looks like the original ZMenu: game font, numpad controls, hints, controller support.</li>
     <li>Settings are saved in <code>ZMenuRVGL.ini</code> and the ZMenu folder. Old ZMenu settings still work.</li>
     <li>On other RVGL versions the menu opens, but game features stay off.</li>
@@ -115,7 +111,8 @@
     <li>Menu size, position, text size and UI scale</li>
     <li>Airbreak speed, mouse fly speed, scroll speed</li>
     <li>Hints, ignore keys when tabbed out, controller support</li>
-    <li>View keybinds, load keys from .ini, save and load settings</li>
+    <li>Rebind keys in the menu, load keys from .ini, save and load settings</li>
+    <li>Themes: 6 built-in looks, import and export .xmt theme files, or make your own in the theme editor with a live preview</li>
   </ul>
 
   <h3>Experimental</h3>
@@ -138,7 +135,7 @@
     <li>Settings saved in <code>ZMenu_Chaos.ini</code>, log in <code>ZChaosEffectLog.log</code></li>
   </ul>
 
-  <h3>Chaos Effects (183)</h3>
+  <h3>Chaos Effects (184)</h3>
   <p><b>Weapons and pickups:</b> Give Shockwave, Give Firework, Give 3 Fireworks, Give Bomb, Give 3 Water Bombs, Give Electro Pulse, Give Oil Slick, Give Chrome Ball, Give Turbo, Give Fake Pickup, Give Star, the same 11 for all opponents, Remove Current Powerup, Unlimited Ammo</p>
   <p><b>Explosions and launches:</b> Explode Car, Explode All Opponents, Launch Player, Launch All Cars, Launch into Narnia, Massdriver, Goodbye, Lift Me Up, Invert Current Velocity, Wrong Way</p>
   <p><b>Teleports:</b> Teleport All Vehicles to You, Teleport All Vehicles in Front of You, Teleport to Random Vehicle, Teleport to Heaven, Teleport to Race Start, Teleport to Current Location, Attach to Nearest Car, Reset, Packet Loss</p>
@@ -146,16 +143,75 @@
   <p><b>Laps:</b> Add 1 Lap, Add 3 Laps, Remove 1 Lap</p>
   <p><b>Car shapes:</b> Big Cars, Tiny Cars, Wide Cars, Very Wide Cars, Tall Cars, Long Cars, Flat Cars, Paper Cars, C H O N K Y Cars, Reverse Cars, Tall Bois, Paper Dario, Nightmare Cars</p>
   <p><b>Object shapes:</b> Big Objects, Tiny Objects, Paper Objects, Wide Objects, Very Wide Objects, Tall Objects, Long Objects, Reverse Objects, Flipped Objects, Flat Objects, Oh god what have you done</p>
-  <p><b>Physics:</b> No Car to Car Collision, Airbreak, Bouncy Cars, Slightly Bouncy Cars, Very Bouncy Cars, Pinball, No Car Gravity, No Mass?, X10 Gravity, Physics have left the chat, GRUG SMASH, LET IT RIP, RIP HARDER, Beyblades, Spinning Traffic, Car Speedup, Need for Speed, Cruise Control, Gravity Field, Hyper Gravity Field, Forcefield, Earthquake, Earthquake while someone's playing dubstep, Realistic Cars?, What the car doin?</p>
+  <p><b>Physics:</b> No Car to Car Collision, Airbreak, Bouncy Cars, Slightly Bouncy Cars, Very Bouncy Cars, Pinball, No Car Gravity, No Mass?, X10 Gravity, Physics have left the chat, Realistic Cars?, What the car doin?, GRUG SMASH, LET IT RIP, RIP HARDER, Beyblades, Spinning Traffic, Car Speedup, Need for Speed, Cruise Control, Gravity Field, Hyper Gravity Field, Forcefield, Earthquake, Earthquake while someone's playing dubstep</p>
   <p><b>Controls:</b> No Steering, Half Steering, Crazy Steering, Steer Bias (Left), Steer Bias (Right), Pedal to the Metal, Disable Brakes, Half Brakes, Reverse Gear, Faulty Gas Pedal, No Control, Tesla Mode</p>
   <p><b>Time:</b> Slow-mo, Game Speedup, Random Game Speed, Standstill, SUPERHOT</p>
   <p><b>Camera:</b> GTA 2, GTA -2, Free Camera, Rotatable Camera, San Andreas Camera, Super Mario 64 Camera, Australia Mode, Look Behind, "It's easier to aim", they said, Is it easier to aim yet?, Low FOV, Quake Pro</p>
   <p><b>World textures:</b> Pepega World, It's Cat Time, Forgot to install CS:S, Unaware</p>
   <p><b>Text:</b> UwUify, Pepega Text, Kitty Text, Neko Text, Buttsbot</p>
-  <p><b>Screen:</b> Flip Screen, Portrait Mode, Anti-Portrait Mode, DVD Screensaver, Blind, Good luck, Fading Out, Sleepy Mode, Fake Lag, Fake Crash, RainbowPls, Nightmare fuel, 4K RTX Realistic ENB Simulator, QuantV Mode, Crashed! (Canyon Screen Filter), Juiced 2 DS, Jell-o, I need a drink, Thunderstorm, Rainy Weather, Too Much Information, Familiar Chaos UI, Roll Chaos Credits</p>
+  <p><b>Screen:</b> Flip Screen, Portrait Mode, Anti-Portrait Mode, DVD Screensaver, Blind, Good luck, Fading Out, Sleepy Mode, Fake Lag, Fake Crash, RainbowPls, Nightmare fuel, 4K RTX Realistic ENB Simulator, QuantV Mode, Crashed! (Canyon Screen Filter), Juiced 2 DS, Jell-o, I need a drink, Thunderstorm, Rainy Weather, Re-Volt Credits, Too Much Information, Familiar Chaos UI, Roll Chaos Credits</p>
   <p><b>Meta:</b> 3 Random Effects, Combo Time, OMEGA COMBO TIME, Clear Active Effects, Refill Active Effect Timers, Reset Effect Cycle, Trigger a Disabled Effect, Fake Effect, Nothing, Spawn Air, Delete All Camels</p>
 
+  <h2 id="changelog">Changelog</h2>
+  <h3 id="v0.1.0.6">0.1.0.6</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.6.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.6-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.6-linux.zip" download>Linux</a> | <a href="downloads/macos/XMenu-0.1.0.6-macos.zip" download>macOS</a></p>
+  <ul>
+    <li>New: Themes (Trainer Settings &gt; Themes) change how the menu looks. 6 are built in (XMenu Default, Classic Re-Volt, Retro CRT, Racing HUD, Neon Nights, Minimal), .xmt theme files can be imported and exported, and you can make your own in the theme editor with a live preview</li>
+    <li>Keys can be changed in the menu: Trainer Settings &gt; Keybinds. Select a key and press the new one; Left unbinds it, Right puts the default back</li>
+    <li>Time Trial laps aren't saved as records or ghosts while a cheat or Chaos is changing the race</li>
+    <li>The numpad menu keys also work with Num Lock off (Windows)</li>
+    <li>Fixed specks under and between letters in the menu text</li>
+    <li>Fixed two lines of the key table being copied into the settings part of ZMenuRVGL.ini</li>
+    <li>Fixed the menu keys also typing into the game's text fields (such as the profile name) while the menu is open</li>
+    <li>Install notes for Steam Deck and Windows on Arm, not tested yet. macOS is now marked as not tested yet too</li>
+  </ul>
+  <h3 id="v0.1.0.5">0.1.0.5</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.5.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.5-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.5-linux.zip" download>Linux</a> | <a href="downloads/macos/XMenu-0.1.0.5-macos.zip" download>macOS</a></p>
+  <ul>
+    <li>New Linux version (64-bit) with everything the Windows version has, see Install</li>
+    <li>New macOS version (Intel, and Apple Silicon through Rosetta 2) with everything the Windows version has, see Install</li>
+  </ul>
+  <h3 id="v0.1.0.4">0.1.0.4</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.4.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.4-win32.zip" download>Windows 32-bit</a></p>
+  <ul>
+    <li>GTA 2 and GTA -2 cameras no longer turn with your car: the view keeps facing one direction</li>
+    <li>Reverse Cars only look reversed now: with Physical Car Shapes the CPU cars thought they were driving backwards</li>
+  </ul>
+  <h3 id="v0.1.0.3">0.1.0.3</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.3.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.3-win32.zip" download>Windows 32-bit</a></p>
+  <ul>
+    <li>New camera and Chaos effect: Super Mario 64 Camera - hangs behind your car like Lakitu instead of turning with it; Numpad 4/6 swing it 45 degrees, Numpad 8/2 zoom</li>
+    <li>New Chaos effects: Realistic Cars? (cars stop resisting spins for 30 seconds) and What the car doin? (spins build up instead for 20 seconds; Unstable)</li>
+    <li>Platinum Credits is now called Re-Volt Credits, as the same credits also play from Options &gt; View Credits</li>
+    <li>Add 5 Laps and Add 10 Laps are replaced with Add 1 Lap and Add 3 Laps</li>
+    <li>Unaware holds its first frame for a moment before each play, like in other chaos mods</li>
+    <li>Chaos Debug Options has a search bar: type part of an effect name, go down to it and press Enter to trigger it</li>
+    <li>Changing your car (Player Model, We Come in Peace, Go Shopping, Like Clockwork) keeps your speed instead of stopping you</li>
+    <li>Car size effects (Paper, Wide, Tall, Long, Flat, Chonky, Reverse, Big, Tiny Cars and the rest): the wheels, springs and axles change with the body and stay in their place on the car, and the car stays on the road instead of sinking into it or floating</li>
+    <li>Skid marks and tyre smoke of those cars come from where the wheels are drawn, with skinny marks for paper cars</li>
+    <li>Car size effects are physical now: Wide Cars hit walls at their drawn width and Tall Cars stand on tall wheels. Big Cars, Very Wide Cars and C H O N K Y Cars only look that way (turn off Chaos &gt; Effect Options &gt; Physical Car Shapes to have all of them only look that way)</li>
+  </ul>
+  <h3 id="v0.1.0.2">0.1.0.2</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.2.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.2-win32.zip" download>Windows 32-bit</a></p>
+  <ul>
+    <li>New Chaos effect: Platinum Credits - the sepia old-film look from the credits after beating the Platinum cup</li>
+    <li>Fixed cars getting the wrong texture when you spawn a different car after lots of cars (up to 30 different models at once; a 31st is refused with a message)</li>
+    <li>Fixed Give Fake Pickup and Give Fake Pickup to All Opponents: they give a real fake pickup now, and other pickups can be picked up again</li>
+    <li>Fixed Explode Car not blowing up your own car</li>
+    <li>Fixed Slow-mo, Game Speedup, Random Game Speed, Standstill and SUPERHOT only changing the timer: they change the speed of the whole game now</li>
+    <li>Fixed Car Speedup doing nothing</li>
+    <li>Fixed Tesla Mode in championships: pausing no longer ends the race or lets you spectate other cars</li>
+    <li>Unaware is animated now</li>
+    <li>Texture effects no longer mess up animated water</li>
+    <li>Added bonczy to the in-game credits as a playtester</li>
+    <li>32-bit: game speed effects are not available, and Tesla Mode is skipped in championships</li>
+  </ul>
+  <h3 id="v0.1.0.1">0.1.0.1</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.1.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.1-win32.zip" download>Windows 32-bit</a></p>
+  <h3 id="v0.1.0.0">0.1.0.0</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.0.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.0-win32.zip" download>Windows 32-bit</a></p>
+
   <hr>
-  <p>Made by sinaosal. Based on ZMenu RVGL.</p>
+  <p>Made by sinaosal. Playtesters: sinaosal, bonczy. Idea from Zolika1351's ZMenu RVGL Chaos; the images and sounds in XMenuAssets, except cat.bmp, come from it.</p>
 </body>
 </html>

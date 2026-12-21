@@ -13,12 +13,12 @@
   <h1>XMenu RVGL Chaos</h1>
   <p>Trainer menu and Chaos Mod for RVGL 23.1030a1 (Windows 64-bit and 32-bit, Linux 64-bit, macOS). Press F7 in-game to open it.</p>
 
-  <h2>Download XMenu 0.1.0.6</h2>
+  <h2>Download XMenu 0.1.0.7</h2>
   <ul>
-    <li><a href="downloads/win64/XMenu-0.1.0.6.zip" download>Windows 64-bit</a> (1.77 MB)</li>
-    <li><a href="downloads/win32/XMenu-0.1.0.6-win32.zip" download>Windows 32-bit</a> (1.71 MB)</li>
-    <li><a href="downloads/linux/XMenu-0.1.0.6-linux.zip" download>Linux</a> (3.00 MB)</li>
-    <li><a href="downloads/macos/XMenu-0.1.0.6-macos.zip" download>macOS</a> (3.00 MB, not tested yet)</li>
+    <li><a href="downloads/win64/XMenu-0.1.0.7.zip" download>Windows 64-bit</a> (1.78 MB)</li>
+    <li><a href="downloads/win32/XMenu-0.1.0.7-win32.zip" download>Windows 32-bit</a> (1.72 MB)</li>
+    <li><a href="downloads/linux/XMenu-0.1.0.7-linux.zip" download>Linux</a> (3.01 MB)</li>
+    <li><a href="downloads/macos/XMenu-0.1.0.7-macos.zip" download>macOS</a> (3.01 MB, not tested yet)</li>
   </ul>
   <p>Older versions: see the <a href="#changelog">changelog</a>.</p>
 
@@ -55,6 +55,7 @@
     <li>Time Trial laps aren't saved as records or ghosts while a cheat or Chaos is changing the race.</li>
     <li>On 32-bit RVGL the game speed effects are not available, and Tesla Mode is skipped in championships.</li>
     <li>On Linux and macOS, custom effect sounds have to be .wav files.</li>
+    <li>When the game starts, XMenu looks up the newest version number on this website (hosted on GitHub) and tells you if there is a new version. It downloads nothing else and sends no information about you or your game. You can turn it off in Trainer Settings &gt; Check for Updates.</li>
   </ul>
 
   <h2>Features</h2>
@@ -111,6 +112,7 @@
     <li>Menu size, position, text size and UI scale</li>
     <li>Airbreak speed, mouse fly speed, scroll speed</li>
     <li>Hints, ignore keys when tabbed out, controller support</li>
+    <li>Update check: a message when a new version is out, with a button that opens the download page</li>
     <li>Rebind keys in the menu, load keys from .ini, save and load settings</li>
     <li>Themes: 6 built-in looks, import and export .xmt theme files, or make your own in the theme editor with a live preview</li>
   </ul>
@@ -153,6 +155,19 @@
   <p><b>Meta:</b> 3 Random Effects, Combo Time, OMEGA COMBO TIME, Clear Active Effects, Refill Active Effect Timers, Reset Effect Cycle, Trigger a Disabled Effect, Fake Effect, Nothing, Spawn Air, Delete All Camels</p>
 
   <h2 id="changelog">Changelog</h2>
+  <h3 id="v0.1.0.7">0.1.0.7</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.7.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.7-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.7-linux.zip" download>Linux</a> | <a href="downloads/macos/XMenu-0.1.0.7-macos.zip" download>macOS</a></p>
+  <ul>
+    <li>New: XMenu tells you when a new version is out, and About has a button that opens the download page. It never downloads or installs anything by itself. Turn it off in Trainer Settings &gt; Check for Updates</li>
+    <li>Fixed crashes in the theme editor (Close Editor, Undo All Changes, Create Theme, Create Editable Copy, Edit Current Theme)</li>
+    <li>Fixed importing a theme deleting another theme that you had renamed</li>
+    <li>Fixed unsaved theme changes being lost when choosing Edit again or reloading</li>
+    <li>Fixed typing in a menu text field also triggering hotkeys (such as - resetting the car)</li>
+    <li>Fixed colours written as numbers (such as 255,0,0) being ignored in theme files, and theme files saved by some versions of Notepad not loading properly</li>
+    <li>Fixed arrow keys being shown as "Num 8" and so on in Keybinds, and the start message always saying F7</li>
+    <li>Fixed the Chaos effect Too Much Information clearing your Info Display</li>
+    <li>If XMenu switches itself off after an error, the camera, game speed and keys now go back to normal</li>
+  </ul>
   <h3 id="v0.1.0.6">0.1.0.6</h3>
   <p>Download: <a href="downloads/win64/XMenu-0.1.0.6.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.6-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.6-linux.zip" download>Linux</a> | <a href="downloads/macos/XMenu-0.1.0.6-macos.zip" download>macOS</a></p>
   <ul>

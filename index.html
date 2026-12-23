@@ -11,25 +11,26 @@
 <body>
   <img src="XMenu-Logo.png" alt="XMenu" width="200">
   <h1>XMenu RVGL Chaos</h1>
-  <p>Trainer menu and Chaos Mod for RVGL 23.1030a1 (Windows 64-bit and 32-bit, Linux 64-bit, macOS). Press F7 in-game to open it.</p>
+  <p>Trainer menu and Chaos Mod for RVGL 23.1030a1 (Windows 64-bit and 32-bit, Linux 64-bit and ARM64, macOS). Press F7 in-game to open it.</p>
 
-  <h2>Download XMenu 0.1.0.7</h2>
+  <h2>Download XMenu 0.1.0.8</h2>
   <ul>
-    <li><a href="downloads/win64/XMenu-0.1.0.7.zip" download>Windows 64-bit</a> (1.78 MB)</li>
-    <li><a href="downloads/win32/XMenu-0.1.0.7-win32.zip" download>Windows 32-bit</a> (1.72 MB)</li>
-    <li><a href="downloads/linux/XMenu-0.1.0.7-linux.zip" download>Linux</a> (3.01 MB)</li>
-    <li><a href="downloads/macos/XMenu-0.1.0.7-macos.zip" download>macOS</a> (3.01 MB, not tested yet)</li>
+    <li><a href="downloads/win64/XMenu-0.1.0.8.zip" download>Windows 64-bit</a> (1.86 MB)</li>
+    <li><a href="downloads/win32/XMenu-0.1.0.8-win32.zip" download>Windows 32-bit</a> (1.78 MB)</li>
+    <li><a href="downloads/linux/XMenu-0.1.0.8-linux.zip" download>Linux</a> (3.10 MB)</li>
+    <li><a href="downloads/linux-arm64/XMenu-0.1.0.8-linux-arm64.zip" download>Linux ARM64</a> (3.06 MB, experimental: only tested in an emulator)</li>
+    <li><a href="downloads/macos/XMenu-0.1.0.8-macos.zip" download>macOS</a> (3.10 MB, not tested yet)</li>
   </ul>
   <p>Older versions: see the <a href="#changelog">changelog</a>.</p>
 
   <h2>Install</h2>
   <p><b>RVGL Launcher (Windows):</b> close RVGL, then copy the <code>rvgl_win64</code> (or <code>rvgl_win32</code>) and <code>rvgl_assets</code> folders from the zip into <code>%LOCALAPPDATA%\rvmm\packs</code> (merge and replace).</p>
   <p><b>Standalone (Windows):</b> copy the contents of <code>rvgl_win64</code> (or <code>rvgl_win32</code>) and <code>rvgl_assets</code> next to <code>rvgl.exe</code>.</p>
-  <p><b>Linux:</b> copy the contents of <code>rvgl_linux</code> and <code>rvgl_assets</code> next to the <code>rvgl</code> script, then start the game with <code>./rvgl-xmenu</code> instead of <code>./rvgl</code>.</p>
+  <p><b>Linux:</b> copy the contents of <code>rvgl_linux</code> and <code>rvgl_assets</code> next to the <code>rvgl</code> script, then start the game with <code>./rvgl-xmenu</code> instead of <code>./rvgl</code>. On a 64-bit ARM board (Raspberry Pi and similar), use the Linux ARM64 zip the same way.</p>
   <p><b>macOS:</b> put the contents of <code>rvgl_macos</code> next to <code>RVGL.app</code> and copy <code>XMenuAssets</code> from <code>rvgl_assets</code> into <code>~/Library/Application Support/RVGL</code>. Run <code>xattr -dr com.apple.quarantine</code> on the folder once, then start the game with <code>RVGL XMenu.command</code>. Apple Silicon Macs run it through Rosetta 2.</p>
   <p><b>Steam Deck:</b> in Desktop Mode, install the Linux version next to a portable RVGL as above and add <code>rvgl-xmenu</code> to Steam as a non-Steam game. With the Windows RVGL Launcher under Proton, copy the Windows folders into the launcher's packs folder inside the Proton prefix and set the launcher's Launch Options to <code>WINEDLLOVERRIDES="version=n,b" %command%</code>. The README in each zip has the steps.</p>
   <p><b>Windows on Arm:</b> Windows 11 runs the 64-bit version through emulation, Windows 10 only the 32-bit one.</p>
-  <p>macOS, Steam Deck and Windows on Arm are not tested yet. If you try one, please report whether it works and include <code>ZMenu/ZMenuLog.txt</code>.</p>
+  <p>macOS, Linux ARM64 on a real board, Steam Deck and Windows on Arm are not tested yet. If you try one, please report whether it works and include <code>ZMenu/ZMenuLog.txt</code>.</p>
   <p>To remove it, delete <code>version.dll</code> and <code>XMenu.dll</code> (Linux: <code>libxmenu.so</code> and <code>rvgl-xmenu</code>, macOS: <code>libxmenu.dylib</code> and <code>RVGL XMenu.command</code>).</p>
 
   <h2>Keys</h2>
@@ -103,7 +104,8 @@
     <li>Airbreak, mouse fly, unlimited ammo, no car collision, AI Control</li>
     <li>Up to 30 opponents in the menu</li>
     <li>Clockwork Carnage grid (tight grid for lots of cars)</li>
-    <li>Raise the car limit to 512 (needs a restart)</li>
+    <li>Raise the car limit to 512, also for Number of Cars in RVGL's Game Settings (needs a restart)</li>
+    <li>Up to 255 laps in RVGL's Game Settings</li>
     <li>Car counter</li>
   </ul>
 
@@ -114,7 +116,7 @@
     <li>Hints, ignore keys when tabbed out, controller support</li>
     <li>Update check: a message when a new version is out, with a button that opens the download page</li>
     <li>Rebind keys in the menu, load keys from .ini, save and load settings</li>
-    <li>Themes: 6 built-in looks, import and export .xmt theme files, or make your own in the theme editor with a live preview</li>
+    <li>Themes: 7 built-in looks, import and export .xmt theme files, or make your own in the theme editor with a live preview</li>
   </ul>
 
   <h3>Experimental</h3>
@@ -131,6 +133,7 @@
     <li>Per effect: on/off, length, trigger, times used, custom sound (<code>XMenuAssets/CustomEffectSounds/&lt;id&gt;.mp3</code>)</li>
     <li>See the effect order, trigger a random effect, export all effects to .csv</li>
     <li>Look: presets (Default, Seems familiar..., Alternate Left/Right, Classic), position, size, alignment, stacking, background, timer bar colour, show hidden effects, hide UI</li>
+    <li>Custom Effects: make your own effects in the menu, share and import them as <code>.xme</code> files</li>
     <li>Sound: volume and sound test</li>
     <li>Effect Options: Physical Car Shapes (turn off to make car size effects only change how cars look)</li>
     <li>Debug: search effects by name, trigger any effect by ID, stop all, refill timers, reset order</li>
@@ -155,6 +158,20 @@
   <p><b>Meta:</b> 3 Random Effects, Combo Time, OMEGA COMBO TIME, Clear Active Effects, Refill Active Effect Timers, Reset Effect Cycle, Trigger a Disabled Effect, Fake Effect, Nothing, Spawn Air, Delete All Camels</p>
 
   <h2 id="changelog">Changelog</h2>
+  <h3 id="v0.1.0.8">0.1.0.8</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.8.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.8-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.8-linux.zip" download>Linux</a> | <a href="downloads/linux-arm64/XMenu-0.1.0.8-linux-arm64.zip" download>Linux ARM64</a> | <a href="downloads/macos/XMenu-0.1.0.8-macos.zip" download>macOS</a></p>
+  <ul>
+    <li>New: Custom Effects (Chaos Mod &gt; Custom Effects). Build your own Chaos effects from 52 kinds of actions, try them right away in a race, and share them as .xme files. The files only hold settings, never code, and XMenu shows what an effect does before you install it</li>
+    <li>New: races with up to 512 cars. Turn on Unlock Global Car Limit, restart RVGL, and set Number of Cars in RVGL's own Game Settings. The extra cars line up behind the grid along the track and start with everyone else. Works in single races and Clockwork Carnage; several hundred cars need a fast PC</li>
+    <li>New option 255 Laps Support: Number of Laps in Game Settings goes up to 255 instead of 20</li>
+    <li>New theme: SMenu, the 7th built-in look</li>
+    <li>New: experimental Linux ARM64 version (Raspberry Pi and similar boards). It has only run in an emulator so far. The car limit, 30 Opponents Support, the Clockwork Carnage grid and the game speed effects are missing in it</li>
+    <li>Fixed cars falling through the ground in races with more than about 256 cars</li>
+    <li>Fixed the Chaos effect Need for Speed, which did nothing. It now raises your top speed</li>
+    <li>Fixed car values such as gravity staying changed after two Chaos effects that change them overlapped</li>
+    <li>30 Opponents Support: cars 17 to 30 line up along the track. Before, they could start off the track</li>
+    <li>Known issue: when two custom effects that change the camera or give unlimited ammo overlap, the camera or unlimited ammo can stay on afterwards. Turn it off in Options</li>
+  </ul>
   <h3 id="v0.1.0.7">0.1.0.7</h3>
   <p>Download: <a href="downloads/win64/XMenu-0.1.0.7.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.7-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.7-linux.zip" download>Linux</a> | <a href="downloads/macos/XMenu-0.1.0.7-macos.zip" download>macOS</a></p>
   <ul>

@@ -13,14 +13,15 @@
   <h1>XMenu RVGL Chaos</h1>
   <p>Trainer menu and Chaos Mod for RVGL 23.1030a1 (Windows 64-bit and 32-bit, Linux 64-bit and ARM64, macOS). Press F7 in-game to open it.</p>
 
-  <h2>Download XMenu 0.1.0.8</h2>
+  <h2>Download XMenu 0.1.0.9</h2>
   <ul>
-    <li><a href="downloads/win64/XMenu-0.1.0.8.zip" download>Windows 64-bit</a> (1.86 MB)</li>
-    <li><a href="downloads/win32/XMenu-0.1.0.8-win32.zip" download>Windows 32-bit</a> (1.78 MB)</li>
-    <li><a href="downloads/linux/XMenu-0.1.0.8-linux.zip" download>Linux</a> (3.10 MB)</li>
-    <li><a href="downloads/linux-arm64/XMenu-0.1.0.8-linux-arm64.zip" download>Linux ARM64</a> (3.06 MB, experimental: only tested in an emulator)</li>
-    <li><a href="downloads/macos/XMenu-0.1.0.8-macos.zip" download>macOS</a> (3.10 MB, not tested yet)</li>
+    <li><a href="downloads/win64/XMenu-0.1.0.9.zip" download>Windows 64-bit</a> (1.91 MB)</li>
+    <li><a href="downloads/win32/XMenu-0.1.0.9-win32.zip" download>Windows 32-bit</a> (1.83 MB)</li>
+    <li><a href="downloads/linux/XMenu-0.1.0.9-linux.zip" download>Linux</a> (3.15 MB)</li>
+    <li><a href="downloads/linux-arm64/XMenu-0.1.0.9-linux-arm64.zip" download>Linux ARM64</a> (3.10 MB, experimental: only tested in an emulator)</li>
+    <li><a href="downloads/macos/XMenu-0.1.0.9-macos.zip" download>macOS</a> (3.15 MB, not tested yet)</li>
   </ul>
+  <p id="defender"><b>Windows Defender alert:</b> Defender may flag <code>version.dll</code> in the 64-bit versions 0.1.0.7 to 0.1.0.9 as a trojan. I believe it's a false alarm and have reported it to Microsoft. Please don't turn off your antivirus; if you're unsure, wait for their answer.</p>
   <p>Older versions: see the <a href="#changelog">changelog</a>.</p>
 
   <h2>Install</h2>
@@ -40,6 +41,7 @@
     Numpad 4/6 - change value<br>
     Numpad 5 - select<br>
     Numpad 0 - back<br>
+    Mouse (menu open) - click to select, &lt; &gt; to change, right-click to go back, wheel to scroll<br>
     F6 - airbreak (W/S up/down, Numpad 8/2/4/6 move)<br>
     Hold middle mouse - fly where you look (if turned on)<br>
     ; - unlimited ammo<br>
@@ -65,7 +67,7 @@
   <ul>
     <li>Works with standalone RVGL and the RVGL Launcher on Windows, and with standalone RVGL on Linux and macOS.</li>
     <li>Looks like the original ZMenu: game font, numpad controls, hints, controller support.</li>
-    <li>Settings are saved in <code>ZMenuRVGL.ini</code> and the ZMenu folder. Old ZMenu settings still work.</li>
+    <li>Settings are saved in <code>ZMenuRVGL.ini</code> and the ZMenu folder. Old ZMenu settings still work, except its menu size, position and speeds.</li>
     <li>On other RVGL versions the menu opens, but game features stay off.</li>
     <li>Online: XMenu closes, turns off all cheats and Chaos, and stays locked until you leave the lobby.</li>
   </ul>
@@ -79,12 +81,13 @@
 
   <h3>Spawn</h3>
   <ul>
-    <li>Spawn any car, as many as the car limit allows</li>
+    <li>Spawn any car, as many as the car limit allows, with a search by name</li>
     <li>Pick the AI type: CPU, Local, Remote, Ghost, Replay, Frontend, Display, CalcStats</li>
     <li>Spawn next to you or on the start grid</li>
     <li>Change your own car to any car mid-race</li>
     <li>Spawn any object and select it</li>
     <li>Move, rotate, teleport to or delete the selected object</li>
+    <li>Move parked (LOCAL) cars with the mouse in the free cameras</li>
   </ul>
 
   <h3>Racers</h3>
@@ -100,11 +103,11 @@
     <li>Info display with 8 slots (car name, player, timestep, pointers, track, object count and more)</li>
     <li>Car size (0.1x to 10x) and car gravity (0x to 10x)</li>
     <li>Change the current race: laps, pickups on/off, random cars, random track</li>
-    <li>Cameras: Free, Rotatable, Top Down, GTA SA, GTA III, Super Mario 64 (Numpad 4/6 swing, Numpad 8/2 zoom)</li>
+    <li>Cameras: Free (with tilt), Rotatable, Top Down, GTA SA, GTA III, Super Mario 64 (Numpad 4/6 swing, Numpad 8/2 zoom)</li>
     <li>Airbreak, mouse fly, unlimited ammo, no car collision, AI Control</li>
     <li>Up to 30 opponents in the menu</li>
     <li>Clockwork Carnage grid (tight grid for lots of cars)</li>
-    <li>Raise the car limit to 512, also for Number of Cars in RVGL's Game Settings (needs a restart)</li>
+    <li>Raise the car limit to 512, also for Number of Cars in RVGL's Game Settings, with up to 512 different models (needs a restart)</li>
     <li>Up to 255 laps in RVGL's Game Settings</li>
     <li>Car counter</li>
   </ul>
@@ -113,7 +116,7 @@
   <ul>
     <li>Menu size, position, text size and UI scale</li>
     <li>Airbreak speed, mouse fly speed, scroll speed</li>
-    <li>Hints, ignore keys when tabbed out, controller support</li>
+    <li>Hints, ignore keys when tabbed out, mouse and controller support</li>
     <li>Update check: a message when a new version is out, with a button that opens the download page</li>
     <li>Rebind keys in the menu, load keys from .ini, save and load settings</li>
     <li>Themes: 7 built-in looks, import and export .xmt theme files, or make your own in the theme editor with a live preview</li>
@@ -158,6 +161,24 @@
   <p><b>Meta:</b> 3 Random Effects, Combo Time, OMEGA COMBO TIME, Clear Active Effects, Refill Active Effect Timers, Reset Effect Cycle, Trigger a Disabled Effect, Fake Effect, Nothing, Spawn Air, Delete All Camels</p>
 
   <h2 id="changelog">Changelog</h2>
+  <h3 id="v0.1.0.9">0.1.0.9</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.0.9.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.9-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.9-linux.zip" download>Linux</a> | <a href="downloads/linux-arm64/XMenu-0.1.0.9-linux-arm64.zip" download>Linux ARM64</a> | <a href="downloads/macos/XMenu-0.1.0.9-macos.zip" download>macOS</a></p>
+  <ul>
+    <li>New: up to 512 different car models in one race instead of 30. With Unlock Global Car Limit on and Number of Cars above 30, the extra cars are picked from your car's rating and below instead of repeating the same ones</li>
+    <li>New: use the mouse in the menu. Click a row to select it, click &lt; and &gt; to change a value, right-click to go back, and scroll with the wheel. Turn it off in Trainer Settings &gt; Mouse Cursor</li>
+    <li>New: move parked cars with the mouse. Spawn a car with AI Type LOCAL, open RVGL's free camera (F6, needs -dev or -tvtime) or XMenu's Free Camera, click the car and drag an arrow, a ring or the car itself. Hold the right mouse button to look around</li>
+    <li>New: search field in Model List and Player Model. Type part of a car's name or folder</li>
+    <li>New: tilt the Free Camera sideways with Q and E, or in Free Camera Settings</li>
+    <li>Big races: the countdown waits until all cars are loaded, and cars load faster on Windows</li>
+    <li>Fixed missing and stuttering sounds in races with many cars</li>
+    <li>Fixed skid marks stretching across the track and through the air in races with many cars</li>
+    <li>Fixed the lag after someone uses a Star in a race with many cars</li>
+    <li>Fixed a giant menu for players who used the original ZMenu before</li>
+    <li>Fixed the camera, unlimited ammo or AI Control staying on after two effects that change them overlapped, and settings staying changed after editing a custom effect while it was running</li>
+    <li>Fixed scripts of the RVGL Lua Modloader not running in races. Turn off Unlock Global Car Limit when you use it</li>
+    <li>Fixed F6 also turning on Airbreak when it opens RVGL's free camera</li>
+    <li>Selected Object: Up, At, Yaw and Roll now work as in the original ZMenu, and turns are no longer limited to a few degrees</li>
+  </ul>
   <h3 id="v0.1.0.8">0.1.0.8</h3>
   <p>Download: <a href="downloads/win64/XMenu-0.1.0.8.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.0.8-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.0.8-linux.zip" download>Linux</a> | <a href="downloads/linux-arm64/XMenu-0.1.0.8-linux-arm64.zip" download>Linux ARM64</a> | <a href="downloads/macos/XMenu-0.1.0.8-macos.zip" download>macOS</a></p>
   <ul>

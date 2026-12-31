@@ -13,15 +13,15 @@
   <h1>XMenu RVGL Chaos</h1>
   <p>Trainer menu and Chaos Mod for RVGL 23.1030a1 (Windows 64-bit and 32-bit, Linux 64-bit and ARM64, macOS). Press F7 in-game to open it.</p>
 
-  <h2>Download XMenu 0.1.1.0</h2>
+  <h2>Download XMenu 0.1.1.1</h2>
   <ul>
-    <li><a href="downloads/win64/XMenu-0.1.1.0.zip" download>Windows 64-bit</a> (2.08 MB)</li>
-    <li><a href="downloads/win32/XMenu-0.1.1.0-win32.zip" download>Windows 32-bit</a> (1.99 MB)</li>
-    <li><a href="downloads/linux/XMenu-0.1.1.0-linux.zip" download>Linux</a> (3.31 MB)</li>
-    <li><a href="downloads/linux-arm64/XMenu-0.1.1.0-linux-arm64.zip" download>Linux ARM64</a> (3.27 MB, experimental: only tested in an emulator)</li>
-    <li><a href="downloads/macos/XMenu-0.1.1.0-macos.zip" download>macOS</a> (3.32 MB, not tested yet)</li>
+    <li><a href="downloads/win64/XMenu-0.1.1.1.zip" download>Windows 64-bit</a> (2.14 MB)</li>
+    <li><a href="downloads/win32/XMenu-0.1.1.1-win32.zip" download>Windows 32-bit</a> (2.04 MB)</li>
+    <li><a href="downloads/linux/XMenu-0.1.1.1-linux.zip" download>Linux</a> (3.37 MB)</li>
+    <li><a href="downloads/linux-arm64/XMenu-0.1.1.1-linux-arm64.zip" download>Linux ARM64</a> (3.30 MB, experimental: only tested in an emulator)</li>
+    <li><a href="downloads/macos/XMenu-0.1.1.1-macos.zip" download>macOS</a> (3.37 MB, not tested yet)</li>
   </ul>
-  <p id="defender"><b>Windows Defender alert:</b> Defender may flag <code>version.dll</code> in the 64-bit versions 0.1.0.7 to 0.1.1.0 as a trojan. I believe it's a false alarm and have reported it to Microsoft. Please don't turn off your antivirus; if you're unsure, wait for their answer.</p>
+  <p id="defender"><b>Windows Defender alert:</b> Defender may flag <code>version.dll</code> in the 64-bit versions 0.1.0.7 to 0.1.1.1 as a trojan. I believe it's a false alarm and have reported it to Microsoft. Please don't turn off your antivirus; if you're unsure, wait for their answer.</p>
   <p>Older versions: see the <a href="#changelog">changelog</a>.</p>
 
   <h2>Install</h2>
@@ -88,6 +88,7 @@
     <li>Spawn any object and select it</li>
     <li>Move, rotate, teleport to or delete the selected object</li>
     <li>Move parked (LOCAL) cars with the mouse in the free cameras</li>
+    <li>Turn each wheel of a LOCAL car</li>
   </ul>
 
   <h3>Racers</h3>
@@ -101,6 +102,10 @@
   <ul>
     <li>Speedometer, coordinates, FPS, slow FPS, lock camera</li>
     <li>Info display with 8 slots (car name, player, timestep, pointers, track, object count and more)</li>
+    <li>Keyboard overlay: shows the arrow keys you press</li>
+    <li>Race info: who is in 1st, 50th, 100th... place and how far away they are</li>
+    <li>Faster loading for thousands of cars and tracks (Windows)</li>
+    <li>New cars and tracks show up without restarting RVGL</li>
     <li>Car size (0.1x to 10x) and car gravity (0x to 10x)</li>
     <li>Change the current race: laps, pickups on/off, random cars, random track</li>
     <li>Cameras: Free (with tilt), Rotatable, Top Down, GTA SA, GTA III, Super Mario 64 (Numpad 4/6 swing, Numpad 8/2 zoom)</li>
@@ -163,6 +168,25 @@
   <p><b>Meta:</b> 3 Random Effects, Combo Time, OMEGA COMBO TIME, Clear Active Effects, Refill Active Effect Timers, Reset Effect Cycle, Trigger a Disabled Effect, Fake Effect, Nothing, Spawn Air, Delete All Camels</p>
 
   <h2 id="changelog">Changelog</h2>
+  <h3 id="v0.1.1.1">0.1.1.1</h3>
+  <p>Download: <a href="downloads/win64/XMenu-0.1.1.1.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.1.1-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.1.1-linux.zip" download>Linux</a> | <a href="downloads/linux-arm64/XMenu-0.1.1.1-linux-arm64.zip" download>Linux ARM64</a> | <a href="downloads/macos/XMenu-0.1.1.1-macos.zip" download>macOS</a></p>
+  <ul>
+    <li>Fixed: the 32-bit version starts on Windows 7 again. Versions 0.1.0.7 to 0.1.1.0 stopped with the error "GetSystemTimePreciseAsFileTime could not be located"</li>
+    <li>New: Faster Loading (Windows). With thousands of cars and tracks, RVGL starts several times faster and shows a progress bar instead of a black screen. Turn it on in Options &gt; Helpful, then restart RVGL. With -dev you also see what is being loaded</li>
+    <li>New: add cars and tracks while RVGL is running. Copy them into the cars or levels folder and a few seconds later you can use them, no restart needed (not on Linux ARM64). Turn it off in Options &gt; Helpful &gt; Load New Cars and Tracks</li>
+    <li>New: Race Info shows who is in 1st, 50th, 100th... place and how many metres away they are (Options &gt; Helpful)</li>
+    <li>New: Keyboard Overlay shows the arrow keys you press during a race, in two styles made from the game's own pictures (Options &gt; Helpful)</li>
+    <li>New: turn the wheels of LOCAL cars one by one. Click the car in the free camera, click a wheel and drag one of its rings</li>
+    <li>Changed: in the free cameras, the mouse only becomes a cursor after you click a LOCAL car. Click beside the car to get the camera back</li>
+    <li>Changed: Too Much Information now fills the whole screen</li>
+    <li>Changed: you see ahead during Reverse Cars. Before, the camera looked back the whole time and swung around after using Rear View</li>
+    <li>Races with more than 30 cars need less processor time</li>
+    <li>Fixed: with more than 30 cars, almost every pickup was a Star</li>
+    <li>Fixed: Electro Pulse missed most cars in races with more than 30 cars</li>
+    <li>Fixed: wrong places in big races. Everyone after 30th finished as "31th", and from 80th on your own place was wrong too</li>
+    <li>Fixed: blurry menu text on large screens</li>
+    <li>Fixed: with several packs, XMenu could take fonts and pictures from the wrong one</li>
+  </ul>
   <h3 id="v0.1.1.0">0.1.1.0</h3>
   <p>Download: <a href="downloads/win64/XMenu-0.1.1.0.zip" download>Windows 64-bit</a> | <a href="downloads/win32/XMenu-0.1.1.0-win32.zip" download>Windows 32-bit</a> | <a href="downloads/linux/XMenu-0.1.1.0-linux.zip" download>Linux</a> | <a href="downloads/linux-arm64/XMenu-0.1.1.0-linux-arm64.zip" download>Linux ARM64</a> | <a href="downloads/macos/XMenu-0.1.1.0-macos.zip" download>macOS</a></p>
   <ul>
